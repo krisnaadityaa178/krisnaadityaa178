@@ -27,28 +27,27 @@
 <a href="[YOUR_INSTAGRAM_URL]">
   <img src="https://img.shields.io/badge/Instagram-Follow-8B0000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a></div><!-- ==================== ABOUT ME ==================== -->
-<p>
-  biodata
-</p>
+👨‍💻 About Me
+- 🎓 Education: [YOUR EDUCATION / UNIVERSITY]
+- 📍 Location: [YOUR CITY / COUNTRY]
+- 💼 Role: [YOUR ROLE]
+- 🔭 Currently working on: [CURRENT PROJECT]
+- 🌱 Currently learning: [TECHNOLOGIES YOU ARE LEARNING]
+- 💡 Interests: [YOUR TECHNICAL INTERESTS]
+- 📫 Contact: [YOUR EMAIL]
 <!-- ==================== CORE TECH STACK ==================== -->
-<p>
-  <b>Core Tech Stacks</b>
-</p>
+🚀 Core Tech Stacks
 <!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
-<div align="left"><img src="https://skillicons.dev/icons?i=php,javascript,tailwindcss,[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
-<p>
-  <b>Other Tech Stacks</b>
-</p>
+<div align="left"><img src="https://skillicons.dev/icons?i=[CORE_TECH_1],[CORE_TECH_2],[CORE_TECH_3],[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
+🧰 Other Tech Stacks
 <div align="left"><img src="https://skillicons.dev/icons?i=[TECH_1],[TECH_2],[TECH_3],[TECH_4],[TECH_5],[TECH_6],[TECH_7],[TECH_8]&theme=dark" alt="Other Tech Stack" /></div><!-- ==================== TOOLS ==================== -->
-<p>
-  <b>Tools</b>
-</p>
+🔧 Tools
 <div align="left"><img src="https://skillicons.dev/icons?i=[TOOL_1],[TOOL_2],[TOOL_3],[TOOL_4],[TOOL_5]&theme=dark" alt="Tools" /></div><!-- ==================== GITHUB STATS ==================== -->
 📊 GitHub Statistics
 <div align="center"><!-- Replace YOUR_USERNAME in every stats URL -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=krisnaadityaa178&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFD84D&icon_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false&include_all_commits=true" alt="GitHub Stats" /><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krisnaadityaa178&layout=compact&theme=dark&bg_color=0D1117&title_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false" alt="Top Languages" /></div><!-- ==================== CONTRIBUTION STREAK ==================== -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFD84D&icon_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false&include_all_commits=true" alt="GitHub Stats" /><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=dark&bg_color=0D1117&title_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false" alt="Top Languages" /></div><!-- ==================== CONTRIBUTION STREAK ==================== -->
 🔥 Contribution Streak
-<div align="center"><img src="https://streak-stats.demolab.com?user=krisnaadityaa178&theme=dark&background=0D1117&border=8B0000&stroke=FFD84D&ring=FFD84D&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD84D&sideLabels=FFD84D&dates=AAAAAA" alt="GitHub Streak" /></div><!-- ==================== CONTRIBUTION GRAPH ==================== -->
+<div align="center"><img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&background=0D1117&border=8B0000&stroke=FFD84D&ring=FFD84D&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD84D&sideLabels=FFD84D&dates=AAAAAA" alt="GitHub Streak" /></div><!-- ==================== CONTRIBUTION GRAPH ==================== -->
 📈 Contribution Graph
 <div align="center"><!-- Optional contribution snake. Set up the GitHub Action described here:
      https://github.com/Platane/snk
