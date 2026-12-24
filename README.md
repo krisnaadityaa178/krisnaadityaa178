@@ -31,12 +31,18 @@
   biodata
 </p>
 <!-- ==================== CORE TECH STACK ==================== -->
-<b>Core Tech Stacks</b>
+<p>
+  <b>Core Tech Stacks</b>
+</p>
 <!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
 <div align="left"><img src="https://skillicons.dev/icons?i=php,javascript,tailwindcss,[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
-<b>Other Tech Stacks</b>
+<p>
+  <b>Other Tech Stacks</b>
+</p>
 <div align="left"><img src="https://skillicons.dev/icons?i=[TECH_1],[TECH_2],[TECH_3],[TECH_4],[TECH_5],[TECH_6],[TECH_7],[TECH_8]&theme=dark" alt="Other Tech Stack" /></div><!-- ==================== TOOLS ==================== -->
-<b>Tools</b>
+<p>
+  <b>Tools</b>
+</p>
 <div align="left"><img src="https://skillicons.dev/icons?i=[TOOL_1],[TOOL_2],[TOOL_3],[TOOL_4],[TOOL_5]&theme=dark" alt="Tools" /></div><!-- ==================== GITHUB STATS ==================== -->
 📊 GitHub Statistics
 <div align="center"><!-- Replace YOUR_USERNAME in every stats URL -->
