@@ -14,13 +14,13 @@ DESKRIPSI_2
   <a href="https://instagram.com/USERNAME_INSTAGRAM"><img src="https://img.shields.io/badge/@USERNAME__INSTAGRAM-C32AC9?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://linkedin.com/in/USERNAME_LINKEDIN"><img src="https://img.shields.io/badge/USERNAME__LINKEDIN-0A7BBB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://tiktok.com/@USERNAME_TIKTOK"><img src="https://img.shields.io/badge/USERNAME__TIKTOK-161616?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <img src="https://komarev.com/ghpvc/?username=USERNAME_GITHUB&label=Profile%20Views&color=007ec6&style=flat-square" alt="Profile views" />
-  <a href="https://github.com/USERNAME_GITHUB?tab=followers"><img src="https://img.shields.io/github/followers/USERNAME_GITHUB?label=GitHub%20Followers&style=social" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=krisnaadityaa178&label=Profile%20Views&color=007ec6&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/krisnaadityaa178?tab=followers"><img src="https://img.shields.io/github/followers/krisnaadityaa178?label=GitHub%20Followers&style=social" alt="Followers" /></a>
 </p>
 
 ### Core Tech Stacks
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,kotlin" alt="Core tech stacks" />
+  <img src="https://skillicons.dev/icons?i=laravel,react,tailwind,javascript" alt="Core tech stacks" />
 </p>
 
 ### Other Tech Stacks
@@ -30,13 +30,13 @@ DESKRIPSI_2
 
 ### Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,postman,github,notion" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,postman,github,claude" alt="Tools" />
 </p>
 
 ### Statistics
 <p>
-  <img src="https://github-stats-extended.vercel.app/api?username=USERNAME_GITHUB&show_icons=true&bg_color=240000&title_color=FDE68A&text_color=E5A93D&icon_color=FDE68A&ring_color=D9C873&border_color=D0D7DE" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=krisnaadityaa178&show_icons=true&bg_color=240000&title_color=FDE68A&text_color=E5A93D&icon_color=FDE68A&ring_color=D9C873&border_color=D0D7DE" alt="GitHub stats" />
 </p>
 <p>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=USERNAME_GITHUB&layout=compact&langs_count=7&card_width=495&bg_color=240000&title_color=FDE68A&text_color=E5A93D&border_color=D0D7DE" alt="Most used languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=krisnaadityaa178&layout=compact&langs_count=7&card_width=495&bg_color=240000&title_color=FDE68A&text_color=E5A93D&border_color=D0D7DE" alt="Most used languages" />
 </p>
