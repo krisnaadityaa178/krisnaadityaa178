@@ -47,7 +47,7 @@
 <div align="center"><!-- Replace YOUR_USERNAME in every stats URL -->
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFD84D&icon_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false&include_all_commits=true" alt="GitHub Stats" /><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=dark&bg_color=0D1117&title_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false" alt="Top Languages" /></div><!-- ==================== CONTRIBUTION STREAK ==================== -->
 🔥 Contribution Streak
-<div align="center"><img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&background=0D1117&border=8B0000&stroke=FFD84D&ring=FFD84D&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD84D&sideLabels=FFD84D&dates=AAAAAA" alt="GitHub Streak" /></div><!-- ==================== CONTRIBUTION GRAPH ==================== -->
+<div align="center"><img src="https://streak-stats.demolab.com?user=krisnaadityaa178&theme=dark&background=0D1117&border=8B0000&stroke=FFD84D&ring=FFD84D&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD84D&sideLabels=FFD84D&dates=AAAAAA" alt="GitHub Streak" /></div><!-- ==================== CONTRIBUTION GRAPH ==================== -->
 📈 Contribution Graph
 <div align="center"><!-- Optional contribution snake. Set up the GitHub Action described here:
      https://github.com/Platane/snk
