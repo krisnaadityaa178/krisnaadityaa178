@@ -36,7 +36,7 @@
 - 💡 Interests: Artificial Intelligence
 - 📫 Contact: krisnaaditya.mti@gmail.com
 <!-- ==================== CORE TECH STACK ==================== -->
-🚀 Core Tech Stacks
+<p>Core Tech Stacks</p>
 <!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
 <div align="left"><img src="https://skillicons.dev/icons?i=php,[CORE_TECH_2],[CORE_TECH_3],[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
 🧰 Other Tech Stacks
