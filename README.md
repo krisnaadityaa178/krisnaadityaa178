@@ -38,7 +38,7 @@
 <!-- ==================== CORE TECH STACK ==================== -->
 🚀 Core Tech Stacks
 <!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
-<div align="left"><img src="https://skillicons.dev/icons?i=[CORE_TECH_1],[CORE_TECH_2],[CORE_TECH_3],[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
+<div align="left"><img src="https://skillicons.dev/icons?i=php,[CORE_TECH_2],[CORE_TECH_3],[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
 🧰 Other Tech Stacks
 <div align="left"><img src="https://skillicons.dev/icons?i=[TECH_1],[TECH_2],[TECH_3],[TECH_4],[TECH_5],[TECH_6],[TECH_7],[TECH_8]&theme=dark" alt="Other Tech Stack" /></div><!-- ==================== TOOLS ==================== -->
 🔧 Tools
