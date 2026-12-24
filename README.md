@@ -27,16 +27,11 @@
 <a href="[YOUR_INSTAGRAM_URL]">
   <img src="https://img.shields.io/badge/Instagram-Follow-8B0000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a></div><!-- ==================== ABOUT ME ==================== -->
-👨‍💻 About Me
-- 🎓 Education: Bachelor of Computer (S.Kom) - Universitas Muhammadiyah Sumatera Utara 
-- 📍 Location: Medan, Indonesia
-- 💼 Role: Graduate Student (Master of Informatics) - Universitas Sumatera Utara
-- 🔭 Currently working on: Lecture Assistant / Freelance
-- 🌱 Currently learning: Artificial Intelligence / Rust
-- 💡 Interests: Artificial Intelligence
-- 📫 Contact: krisnaaditya.mti@gmail.com
+<p>
+  biodata
+</p>
 <!-- ==================== CORE TECH STACK ==================== -->
-<p>Core Tech Stacks</p>
+<b>Core Tech Stacks</b>
 <!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
 <div align="left"><img src="https://skillicons.dev/icons?i=php,[CORE_TECH_2],[CORE_TECH_3],[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
 🧰 Other Tech Stacks
