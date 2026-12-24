@@ -27,8 +27,11 @@
 <a href="[YOUR_INSTAGRAM_URL]">
   <img src="https://img.shields.io/badge/Instagram-Follow-8B0000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a></div><!-- ==================== ABOUT ME ==================== -->
-👨‍💻 About Me
-- 🎓 Education: [YOUR EDUCATION / UNIVERSITY]
+
+
+
+<h2><b>👨‍💻 About Me</b></h2>
+<br>- 🎓 Education: [YOUR EDUCATION / UNIVERSITY]
 - 📍 Location: [YOUR CITY / COUNTRY]
 - 💼 Role: [YOUR ROLE]
 - 🔭 Currently working on: [CURRENT PROJECT]
@@ -36,31 +39,55 @@
 - 💡 Interests: [YOUR TECHNICAL INTERESTS]
 - 📫 Contact: [YOUR EMAIL]
 <!-- ==================== CORE TECH STACK ==================== -->
-🚀 Core Tech Stacks
-<!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
+
+
+
+<h2><b>🚀 Core Tech Stacks</b></h2>
+<br><!-- Edit the icon codes in the URL. Browse available icons: https://skillicons.dev -->
 <div align="left"><img src="https://skillicons.dev/icons?i=[CORE_TECH_1],[CORE_TECH_2],[CORE_TECH_3],[CORE_TECH_4]&theme=dark" alt="Core Tech Stack" /></div><!-- ==================== OTHER TECH STACK ==================== -->
-🧰 Other Tech Stacks
-<div align="left"><img src="https://skillicons.dev/icons?i=[TECH_1],[TECH_2],[TECH_3],[TECH_4],[TECH_5],[TECH_6],[TECH_7],[TECH_8]&theme=dark" alt="Other Tech Stack" /></div><!-- ==================== TOOLS ==================== -->
-🔧 Tools
-<div align="left"><img src="https://skillicons.dev/icons?i=[TOOL_1],[TOOL_2],[TOOL_3],[TOOL_4],[TOOL_5]&theme=dark" alt="Tools" /></div><!-- ==================== GITHUB STATS ==================== -->
-📊 GitHub Statistics
-<div align="center"><!-- Replace YOUR_USERNAME in every stats URL -->
+
+
+
+<h2><b>🧰 Other Tech Stacks</b></h2>
+<br><div align="left"><img src="https://skillicons.dev/icons?i=[TECH_1],[TECH_2],[TECH_3],[TECH_4],[TECH_5],[TECH_6],[TECH_7],[TECH_8]&theme=dark" alt="Other Tech Stack" /></div><!-- ==================== TOOLS ==================== -->
+
+
+
+<h2><b>🔧 Tools</b></h2>
+<br><div align="left"><img src="https://skillicons.dev/icons?i=[TOOL_1],[TOOL_2],[TOOL_3],[TOOL_4],[TOOL_5]&theme=dark" alt="Tools" /></div><!-- ==================== GITHUB STATS ==================== -->
+
+
+
+<h2><b>📊 GitHub Statistics</b></h2>
+<br><div align="center"><!-- Replace YOUR_USERNAME in every stats URL -->
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=dark&bg_color=0D1117&title_color=FFD84D&icon_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false&include_all_commits=true" alt="GitHub Stats" /><img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=dark&bg_color=0D1117&title_color=FFD84D&text_color=FFFFFF&border_color=8B0000&hide_border=false" alt="Top Languages" /></div><!-- ==================== CONTRIBUTION STREAK ==================== -->
-🔥 Contribution Streak
-<div align="center"><img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&background=0D1117&border=8B0000&stroke=FFD84D&ring=FFD84D&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD84D&sideLabels=FFD84D&dates=AAAAAA" alt="GitHub Streak" /></div><!-- ==================== CONTRIBUTION GRAPH ==================== -->
-📈 Contribution Graph
-<div align="center"><!-- Optional contribution snake. Set up the GitHub Action described here:
+
+
+
+<h2><b>🔥 Contribution Streak</b></h2>
+<br><div align="center"><img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&background=0D1117&border=8B0000&stroke=FFD84D&ring=FFD84D&fire=FF4500&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD84D&sideLabels=FFD84D&dates=AAAAAA" alt="GitHub Streak" /></div><!-- ==================== CONTRIBUTION GRAPH ==================== -->
+
+
+
+<h2><b>📈 Contribution Graph</b></h2>
+<br><div align="center"><!-- Optional contribution snake. Set up the GitHub Action described here:
      https://github.com/Platane/snk
      Then replace YOUR_USERNAME and YOUR_BRANCH below. -->
 <img src="https://github.com/[YOUR_USERNAME]/[YOUR_USERNAME]/blob/[YOUR_BRANCH]/github-contribution-grid-snake.svg" alt="Contribution Snake" /></div><!-- ==================== WAKATIME ==================== -->
-⏱️ Coding Activity
-<div align="center"><!-- Optional: configure WakaTime and its GitHub README integration.
+
+
+
+<h2><b>⏱️ Coding Activity</b></h2>
+<br><div align="center"><!-- Optional: configure WakaTime and its GitHub README integration.
      See https://github.com/athul/waka-readme -->
 <!--START_SECTION:waka-->
 [WAKATIME_STATS_PLACEHOLDER]
 <!--END_SECTION:waka--></div><!-- ==================== PROJECTS ==================== -->
-📌 Featured Projects
-<table>
+
+
+
+<h2><b>📌 Featured Projects</b></h2>
+<br><table>
   <tr>
     <td width="50%">
       <h3 align="center">[PROJECT_ONE_NAME]</h3>
@@ -98,8 +125,11 @@
     </td>
   </tr>
 </table><!-- ==================== TROPHIES ==================== -->
-🏆 GitHub Trophies
-<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=[YOUR_USERNAME]&theme=darkhub&no-frame=true&no-bg=true&column=6" alt="GitHub Trophies" /></div><!-- ==================== PROFILE VIEWS ==================== -->
+
+
+
+<h2><b>🏆 GitHub Trophies</b></h2>
+<br><div align="center"><img src="https://github-profile-trophy.vercel.app/?username=[YOUR_USERNAME]&theme=darkhub&no-frame=true&no-bg=true&column=6" alt="GitHub Trophies" /></div><!-- ==================== PROFILE VIEWS ==================== -->
 <div align="center"><img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&style=for-the-badge&color=8B0000&label=PROFILE+VIEWS" alt="Profile Views" />Thanks for visiting my profile! ✨
 </div><!-- ==================== FOOTER ==================== -->
 <div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=8B0000&height=100&section=footer" /></div>
